@@ -1,0 +1,24 @@
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 에디터 설정
+.vscode/
+.idea/
+*.suo
+*.user
+
+# 로그
+*.log
+
+# 임시 파일
+*.tmp
+*.bak
+
+# 이미지 원본 (용량이 큰 경우 제외)
+# resource/images/raw/
+
+# 빌드 산출물 (현재 없음)
+dist/
+build/
